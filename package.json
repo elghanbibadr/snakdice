@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "NODE_ENV=production node server.js",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && NODE_ENV=production node server.js",
     "lint": "next lint"
-  },  
+  },
   "dependencies": {
     "eslint": "8.33.0",
     "eslint-config-next": "13.1.6",
